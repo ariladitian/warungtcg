@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-05T08:45:01Z",
-  "total": 338,
+  "updated_at": "2026-12-06T08:30:31Z",
+  "total": 351,
   "cards": [
+    {
+      "id": "16576",
+      "name": "ジンベエ(パラレル/illust:Hokuyuu)",
+      "grade": "PSA10",
+      "rarity": "P/P",
+      "set": "P-063",
+      "price_jpy": 3980,
+      "stock": 1,
+      "damaged": true,
+      "url": "https://www.cardrush-op.jp/product/16576",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261204_3cdb44.jpg"
+    },
+    {
+      "id": "16575",
+      "name": "バルトロメオ(フルアート/foil)",
+      "grade": "PSA10",
+      "rarity": "R",
+      "set": "OP04-089",
+      "price_jpy": 3980,
+      "stock": 1,
+      "damaged": true,
+      "url": "https://www.cardrush-op.jp/product/16575",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261204_b784aa.jpg"
+    },
+    {
+      "id": "16564",
+      "name": "ウタ(パラレル/illust:otton)",
+      "grade": "PSA10",
+      "rarity": "SEC/P",
+      "set": "EB03-061",
+      "price_jpy": 5980,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16564",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260829_cdf1d3.jpg"
+    },
     {
       "id": "16560",
       "name": "サンジ(パラレル/illust:lack)",
@@ -183,6 +219,18 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261127_f9df46.jpg"
     },
     {
+      "id": "16468",
+      "name": "ステューシー(パラレル/フルアート)",
+      "grade": "PSA10",
+      "rarity": "C/P",
+      "set": "ST29-006",
+      "price_jpy": 4980,
+      "stock": 3,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16468",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261127_febfdd.jpg"
+    },
+    {
       "id": "16467",
       "name": "カク(パラレル/フルアート)",
       "grade": "PSA10",
@@ -201,7 +249,7 @@
       "rarity": "R/P",
       "set": "OP04-089",
       "price_jpy": 4980,
-      "stock": 1,
+      "stock": 2,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/16466",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261127_88a3b9.jpg"
@@ -225,7 +273,7 @@
       "rarity": "C/P",
       "set": "ST29-002",
       "price_jpy": 4980,
-      "stock": 1,
+      "stock": 3,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/16464",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261127_e98d86.jpg"
@@ -447,18 +495,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261021_b782af.jpg"
     },
     {
-      "id": "15619",
-      "name": "モンキー・D・ルフィ(白文字)",
-      "grade": "PSA10",
-      "rarity": "P",
-      "set": "P-159",
-      "price_jpy": 5980,
-      "stock": 1,
-      "damaged": false,
-      "url": "https://www.cardrush-op.jp/product/15619",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261016_6731aa.jpg"
-    },
-    {
       "id": "15572",
       "name": "ドン!!カード(太陽/ジンベエ)",
       "grade": "PSA10",
@@ -597,7 +633,7 @@
       "rarity": "R/P",
       "set": "OP07-021",
       "price_jpy": 4980,
-      "stock": 1,
+      "stock": 2,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/14872",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260822_4cb768.jpg"
@@ -651,6 +687,18 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260811_fd0fae.jpg"
     },
     {
+      "id": "14327",
+      "name": "ヴィンスモーク・ニジ(パラレル/illust:SHINRA AGENCY Co.Ltd.)",
+      "grade": "PSA10",
+      "rarity": "R/P",
+      "set": "OP06-065",
+      "price_jpy": 4980,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/14327",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260809_6ff9f3.jpg"
+    },
+    {
       "id": "14205",
       "name": "ゾロ十郎(ASIAロゴ有/レリーフ仕様)",
       "grade": "PSA10",
@@ -693,7 +741,7 @@
       "rarity": "C/P",
       "set": "ST21-009",
       "price_jpy": 10800,
-      "stock": 5,
+      "stock": 6,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/13805",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260626_854d58.jpg"
@@ -843,16 +891,16 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260227_c0b1b3.jpg"
     },
     {
-      "id": "12009",
-      "name": "ボア・ハンコック(パラレル/★有り/illust:nuisuke)",
+      "id": "12031",
+      "name": "サボ(3周年ロゴ)",
       "grade": "PSA10",
-      "rarity": "L/P",
-      "set": "OP14-041",
-      "price_jpy": 15800,
+      "rarity": "SEC",
+      "set": "OP07-118",
+      "price_jpy": 6980,
       "stock": 1,
       "damaged": false,
-      "url": "https://www.cardrush-op.jp/product/12009",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260216_80c3b9.jpg"
+      "url": "https://www.cardrush-op.jp/product/12031",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260218_50cf3c.jpg"
     },
     {
       "id": "11749",
@@ -1143,6 +1191,18 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20250515_d17352.jpg"
     },
     {
+      "id": "8106",
+      "name": "ヴィンスモーク・ニジ(フルアート/foil)",
+      "grade": "PSA10",
+      "rarity": "C",
+      "set": "OP06-064",
+      "price_jpy": 4980,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/8106",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20250514_83aa99.jpg"
+    },
+    {
       "id": "8072",
       "name": "トニートニー・チョッパー(パラレル/フルアート/illust:Misa Matoki)",
       "grade": "PSA10",
@@ -1341,7 +1401,7 @@
       "rarity": "UC",
       "set": "OP01-006",
       "price_jpy": 4980,
-      "stock": 1,
+      "stock": 3,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/6581",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20241202_95e2cb.jpg"
@@ -1365,7 +1425,7 @@
       "rarity": "L/P",
       "set": "OP09-001",
       "price_jpy": 6980,
-      "stock": 4,
+      "stock": 3,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/6315",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20241112_57a49f.jpg"
@@ -1383,6 +1443,18 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260203_b08fa8.jpg"
     },
     {
+      "id": "6262",
+      "name": "エドワード・ニューゲート(パラレル/漫画絵)",
+      "grade": "PSA10",
+      "rarity": "SR/P",
+      "set": "OP02-004",
+      "price_jpy": 4980,
+      "stock": 1,
+      "damaged": true,
+      "url": "https://www.cardrush-op.jp/product/6262",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20240310_02ea41.jpg"
+    },
+    {
       "id": "6245",
       "name": "ボア・ハンコック(パラレル/SP/和柄/illust:Sunohara)",
       "grade": "PSA10",
@@ -1393,6 +1465,18 @@
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/6245",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20241026_6c6e3f.jpg"
+    },
+    {
+      "id": "6244",
+      "name": "バギー(パラレル/手配書)",
+      "grade": "PSA10",
+      "rarity": "R/P",
+      "set": "OP09-051",
+      "price_jpy": 21800,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/6244",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20241026_40ac0f.jpg"
     },
     {
       "id": "6240",
@@ -2583,18 +2667,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20231105_a73cbe.jpg"
     },
     {
-      "id": "2210",
-      "name": "ロロノア・ゾロ(illust:Studio Vigor Co.Ltd)",
-      "grade": "PSA10",
-      "rarity": "SR",
-      "set": "OP01-025",
-      "price_jpy": 278000,
-      "stock": 1,
-      "damaged": false,
-      "url": "https://www.cardrush-op.jp/product/2210",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20231105_abd967.jpg"
-    },
-    {
       "id": "2209",
       "name": "ボルサリーノ(CS2023/illust:tatsuya)",
       "grade": "PSA10",
@@ -2709,7 +2781,7 @@
       "rarity": "L/P",
       "set": "EB03-001",
       "price_jpy": 5980,
-      "stock": 50,
+      "stock": 51,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/12975",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260421_277cfd.jpg"
@@ -3903,18 +3975,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261112_d02fec.jpg"
     },
     {
-      "id": "16047",
-      "name": "ジンベエ(ROUND ONE PIECEロゴ)",
-      "grade": "PSA10",
-      "rarity": "C",
-      "set": "ST29-005",
-      "price_jpy": 5980,
-      "stock": 1,
-      "damaged": false,
-      "url": "https://www.cardrush-op.jp/product/16047",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261114_5928f1.jpg"
-    },
-    {
       "id": "16268",
       "name": "リューマ(カラー版)",
       "grade": "PSA10",
@@ -3957,7 +4017,7 @@
       "rarity": "P/P",
       "set": "P-063",
       "price_jpy": 4980,
-      "stock": 4,
+      "stock": 6,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/16551",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261204_3cdb44.jpg"
@@ -4017,7 +4077,7 @@
       "rarity": "UC",
       "set": "OP05-081",
       "price_jpy": 4980,
-      "stock": 1,
+      "stock": 3,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/16552",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261204_04ff4d.jpg"
@@ -4029,7 +4089,7 @@
       "rarity": "R",
       "set": "OP04-089",
       "price_jpy": 4980,
-      "stock": 1,
+      "stock": 2,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/16550",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261204_b784aa.jpg"
@@ -4057,6 +4117,102 @@
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/16555",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261204_f8e70a.jpg"
+    },
+    {
+      "id": "16578",
+      "name": "マキノ(フルアート/foil)",
+      "grade": "PSA10",
+      "rarity": "UC",
+      "set": "OP02-015",
+      "price_jpy": 3980,
+      "stock": 1,
+      "damaged": true,
+      "url": "https://www.cardrush-op.jp/product/16578",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261205_e3dc09.jpg"
+    },
+    {
+      "id": "16572",
+      "name": "マキノ(フルアート/foil)",
+      "grade": "PSA10",
+      "rarity": "UC",
+      "set": "OP02-015",
+      "price_jpy": 4980,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16572",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261205_e3dc09.jpg"
+    },
+    {
+      "id": "16573",
+      "name": "トラファルガー・ロー(フルアート/foil)",
+      "grade": "PSA10",
+      "rarity": "C",
+      "set": "ST03-008",
+      "price_jpy": 4980,
+      "stock": 2,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16573",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261205_8f40cb.jpg"
+    },
+    {
+      "id": "16570",
+      "name": "ロロノア・ゾロ(パラレル/illust:Morechand)",
+      "grade": "PSA10",
+      "rarity": "R/P",
+      "set": "OP09-076",
+      "price_jpy": 6980,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16570",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261205_ba136f.jpg"
+    },
+    {
+      "id": "16569",
+      "name": "ヴェルゴ(フルアート/foil)",
+      "grade": "PSA10",
+      "rarity": "UC",
+      "set": "OP03-079",
+      "price_jpy": 4980,
+      "stock": 2,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16569",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261205_381a02.jpg"
+    },
+    {
+      "id": "16577",
+      "name": "モンキー・Ｄ・ルフィ(パラレル/フルアート)",
+      "grade": "PSA10",
+      "rarity": "C/P",
+      "set": "ST29-012",
+      "price_jpy": 3980,
+      "stock": 1,
+      "damaged": true,
+      "url": "https://www.cardrush-op.jp/product/16577",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261125_85dcea.jpg"
+    },
+    {
+      "id": "16574",
+      "name": "サボ(illust:Sohei Koji)",
+      "grade": "PSA10",
+      "rarity": "P",
+      "set": "P-073",
+      "price_jpy": 4980,
+      "stock": 1,
+      "damaged": true,
+      "url": "https://www.cardrush-op.jp/product/16574",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20250323_5659f1.jpg"
+    },
+    {
+      "id": "16568",
+      "name": "フランキー(パラレル/フルアート)",
+      "grade": "PSA10",
+      "rarity": "C/P",
+      "set": "ST29-010",
+      "price_jpy": 4980,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16568",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261205_1a92b5.jpg"
     }
   ]
 }
