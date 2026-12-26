@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-25T07:21:22Z",
-  "total": 305,
+  "updated_at": "2026-12-26T06:57:17Z",
+  "total": 298,
   "cards": [
+    {
+      "id": "16894",
+      "name": "サボ(パラレル/漫画背景/漫画絵)",
+      "grade": "PSA9",
+      "rarity": "SEC/SP",
+      "set": "OP13-120",
+      "price_jpy": 52800,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16894",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261225_21d17a.jpg"
+    },
+    {
+      "id": "16893",
+      "name": "ボルサリーノ(パラレル/漫画背景/漫画絵)",
+      "grade": "PSA9",
+      "rarity": "R/SP",
+      "set": "OP16-073",
+      "price_jpy": 89800,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/16893",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261225_96cb91.jpg"
+    },
     {
       "id": "16858",
       "name": "ポートガス・D・エース(フルアート/foil/illust:Tacchan)",
@@ -25,18 +49,6 @@
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/16856",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261222_1a0cf8.jpg"
-    },
-    {
-      "id": "16774",
-      "name": "モンキー・D・ルフィ(パラレル/白黒版)",
-      "grade": "PSA10",
-      "rarity": "C/P",
-      "set": "ST13-014",
-      "price_jpy": 6980,
-      "stock": 1,
-      "damaged": true,
-      "url": "https://www.cardrush-op.jp/product/16774",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20240304_d40eb8.jpg"
     },
     {
       "id": "16755",
@@ -387,18 +399,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260929_8d9cf6.jpg"
     },
     {
-      "id": "15403",
-      "name": "ドン!!カード(金枠/ロー)",
-      "grade": "PSA10",
-      "rarity": "-",
-      "set": "-",
-      "price_jpy": 10800,
-      "stock": 1,
-      "damaged": true,
-      "url": "https://www.cardrush-op.jp/product/15403",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20240922_ce2942.jpg"
-    },
-    {
       "id": "15386",
       "name": "ドン!!カード(金枠/ナミ/ゼウス)",
       "grade": "PSA10",
@@ -579,18 +579,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261218_99600f.jpeg"
     },
     {
-      "id": "13172",
-      "name": "ナミ(★無し/ロゴ無し/illust:otton)",
-      "grade": "PSA10",
-      "rarity": "L",
-      "set": "OP11-041",
-      "price_jpy": 8980,
-      "stock": 1,
-      "damaged": false,
-      "url": "https://www.cardrush-op.jp/product/13172",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260516_3ef829.jpg"
-    },
-    {
       "id": "13013",
       "name": "サンジ(英語版/illust:Ono Tako)",
       "grade": "PSA10",
@@ -729,7 +717,7 @@
       "rarity": "SR",
       "set": "ST21-015",
       "price_jpy": 36800,
-      "stock": 2,
+      "stock": 1,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/12070",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260222_39b115.jpg"
@@ -745,18 +733,6 @@
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/11588",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260120_d33a12.jpg"
-    },
-    {
-      "id": "11585",
-      "name": "モンキー・D・ルフィ(パラレル/SP/キャラ背景)",
-      "grade": "PSA10",
-      "rarity": "SP",
-      "set": "OP09-119[OP13]",
-      "price_jpy": 27900,
-      "stock": 1,
-      "damaged": false,
-      "url": "https://www.cardrush-op.jp/product/11585",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20260120_98f9c6.jpg"
     },
     {
       "id": "11542",
@@ -1077,7 +1053,7 @@
       "rarity": "-",
       "set": "-",
       "price_jpy": 10800,
-      "stock": 2,
+      "stock": 1,
       "damaged": true,
       "url": "https://www.cardrush-op.jp/product/7852",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20250206_d374e6.jpg"
@@ -1273,6 +1249,18 @@
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/6016",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20240916_6194c3.jpg"
+    },
+    {
+      "id": "5985",
+      "name": "モンキー・D・ルフィ(ONE PIECE EMOTION)",
+      "grade": "PSA10",
+      "rarity": "P",
+      "set": "P-041",
+      "price_jpy": 5980,
+      "stock": 1,
+      "damaged": false,
+      "url": "https://www.cardrush-op.jp/product/5985",
+      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20240908_cd3498.jpg"
     },
     {
       "id": "5947",
@@ -1671,18 +1659,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20240310_850854.jpg"
     },
     {
-      "id": "2722",
-      "name": "モンキー・D・ルフィ(foil/TREASURECRUISE)",
-      "grade": "PSA10",
-      "rarity": "SR",
-      "set": "ST01-012",
-      "price_jpy": 6980,
-      "stock": 1,
-      "damaged": false,
-      "url": "https://www.cardrush-op.jp/product/2722",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20231219_1a42d0.jpg"
-    },
-    {
       "id": "3579",
       "name": "サンジ(foil/赤枠/漫画絵)",
       "grade": "PSA10",
@@ -2043,18 +2019,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/OPPSA1211_42.jpg"
     },
     {
-      "id": "2661",
-      "name": "モンキー・D・ルフィ",
-      "grade": "PSA10",
-      "rarity": "P",
-      "set": "P-043",
-      "price_jpy": 13800,
-      "stock": 1,
-      "damaged": false,
-      "url": "https://www.cardrush-op.jp/product/2661",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20231210_841be6.jpg"
-    },
-    {
       "id": "2595",
       "name": "ウタ(illust:Misa Matoki)",
       "grade": "PSA10",
@@ -2169,7 +2133,7 @@
       "rarity": "SR/P",
       "set": "OP01-024",
       "price_jpy": 11800,
-      "stock": 2,
+      "stock": 1,
       "damaged": false,
       "url": "https://www.cardrush-op.jp/product/2224",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20231105_8a43bf.jpg"
@@ -3519,18 +3483,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20261205_1a92b5.jpg"
     },
     {
-      "id": "16769",
-      "name": "ドン!!カード(金枠/カイドウ)",
-      "grade": "PSA10",
-      "rarity": "-",
-      "set": "-",
-      "price_jpy": 7980,
-      "stock": 1,
-      "damaged": true,
-      "url": "https://www.cardrush-op.jp/product/16769",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20250716_0912c8.jpg"
-    },
-    {
       "id": "16840",
       "name": "ドン!!カード(金枠/エース)",
       "grade": "PSA10",
@@ -3603,30 +3555,6 @@
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20241221_8eff7c.jpg"
     },
     {
-      "id": "16834",
-      "name": "ドン!!カード(金枠/サカズキ)",
-      "grade": "PSA10",
-      "rarity": "-",
-      "set": "-",
-      "price_jpy": 3980,
-      "stock": 1,
-      "damaged": true,
-      "url": "https://www.cardrush-op.jp/product/16834",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20250301_5766fa.jpg"
-    },
-    {
-      "id": "16831",
-      "name": "ドン!!カード(金枠/ドフラミンゴ)",
-      "grade": "PSA10",
-      "rarity": "-",
-      "set": "-",
-      "price_jpy": 7980,
-      "stock": 1,
-      "damaged": true,
-      "url": "https://www.cardrush-op.jp/product/16831",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20250304_bce7f6.jpg"
-    },
-    {
       "id": "16827",
       "name": "ドン!!カード(金枠/エネル)",
       "grade": "PSA10",
@@ -3637,18 +3565,6 @@
       "damaged": true,
       "url": "https://www.cardrush-op.jp/product/16827",
       "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20240831_cf4ab2.jpg"
-    },
-    {
-      "id": "16825",
-      "name": "ドン!!カード(金枠/ロシナンテ)",
-      "grade": "PSA10",
-      "rarity": "-",
-      "set": "-",
-      "price_jpy": 7480,
-      "stock": 1,
-      "damaged": true,
-      "url": "https://www.cardrush-op.jp/product/16825",
-      "image": "https://www.cardrush-op.jp/data/cardrush-op/product/20250716_47b028.jpg"
     },
     {
       "id": "16822",
